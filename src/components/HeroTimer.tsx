@@ -54,7 +54,7 @@ export function HeroTimer({ skills, mode, showPracticeTip = false }: HeroTimerPr
               {lockedSkill?.title ?? ""}
             </p>
           )}
-          {isIdle && skills.length > 0 && (
+          {!showPracticeTip && isIdle && skills.length > 0 && (
             <p className="text-sm text-muted-foreground mt-2">tap the target to start practicing</p>
           )}
           {showPracticeTip && isIdle && skills.length > 0 && (
